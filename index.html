@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8e7ef">
+<meta name="description" content="Prettywear AI — fashion content studio untuk foto produk, storyboard, hook, script dan caption affiliate.">
+<title>Prettywear AI — Fashion Content Studio</title>
+<style>
+:root{--pink:#d77fa5;--deep:#984d70;--ink:#493743;--muted:#927f8a;--bg:#fffafd;--line:#f0dce6;--card:#fff;--soft:#fff1f6}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#fff6fa,#fffafd 420px);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink)}button,input,select,textarea{font:inherit}.wrap{max-width:980px;margin:auto;padding:20px 16px 50px}.hero{border:1px solid #f1d5e2;border-radius:25px;padding:28px 20px;text-align:center;background:linear-gradient(130deg,#f8dce8,#fff4f8 55%,#f5e8f2);box-shadow:0 12px 35px #b8799412}.logo{font-size:36px}.brand{font-size:27px;font-weight:850;letter-spacing:2px;color:#a6537b}.tag{font-size:11px;letter-spacing:3px;color:#96637b;margin-top:6px}.hero p{font-size:13px;color:#856778;margin:12px 0 0}.layout{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 8px 25px #a75d7d09}.panel h2{font-size:15px;margin:0 0 15px}.field{margin:12px 0}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:#fffafd;border-radius:11px;padding:11px 12px;color:var(--ink);outline:none}.field textarea{min-height:72px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--pink);box-shadow:0 0 0 3px #d77fa51a}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.preview{display:none;margin-top:10px;text-align:center}.preview img{max-height:190px;max-width:100%;border-radius:12px;object-fit:contain}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.tab{background:#fffafd;border:1px solid var(--line);border-radius:11px;padding:11px 8px;font-size:12px;font-weight:650;color:var(--ink);cursor:pointer}.tab.active{background:var(--pink);color:white;border-color:var(--pink)}.primary,.secondary{border:0;border-radius:12px;padding:13px 16px;font-weight:750;cursor:pointer}.primary{background:var(--pink);color:white;width:100%;margin-top:13px}.secondary{background:#fff0f6;color:var(--deep)}.result{display:none;margin-top:16px}.result pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.7 inherit;margin:0;color:var(--ink)}.actions{display:flex;gap:9px;margin-top:14px}.actions button{flex:1}.note{font-size:11px;color:var(--muted);line-height:1.6;margin-top:14px}.footer{text-align:center;color:var(--muted);font-size:11px;margin:22px 0}.pill{display:inline-block;background:#fff0f6;color:#a6537b;padding:5px 9px;border-radius:30px;font-size:10px;font-weight:700}@media(max-width:700px){.layout{grid-template-columns:1fr}.wrap{padding:12px 12px 35px}.hero{padding:23px 12px}.brand{font-size:23px}.panel{padding:15px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="hero"><div class="logo">🎀</div><div class="brand">PRETTYWEAR AI</div><div class="tag">FASHION CONTENT STUDIO</div><p>Create · Style · Inspire · Sell</p></header>
+<div class="layout">
+<section class="panel">
+<h2>01 · Informasi produk</h2>
+<div class="field"><label for="photo">Upload foto produk</label><input id="photo" type="file" accept="image/*"><div class="preview" id="preview"><img id="previewImg" alt="Pratinjau produk"></div></div>
+<div class="field"><label for="name">Nama produk</label><input id="name" placeholder="Contoh: Korean blouse wanita"></div>
+<div class="field"><label for="detail">Detail produk</label><textarea id="detail" placeholder="Contoh: bahan knit, warna cream, lengan panjang, ukuran M–XL"></textarea></div>
+<div class="two"><div class="field"><label for="audience">Target audiens</label><select id="audience"><option>Wanita 18–30 tahun</option><option>Mahasiswi</option><option>Wanita pekerja</option><option>Wanita 25–40 tahun</option></select></div><div class="field"><label for="platform">Platform</label><select id="platform"><option>X dan Threads</option><option>TikTok</option><option>Instagram</option><option>Semua platform</option></select></div></div>
+<div class="field"><label for="style">Gaya konten</label><select id="style"><option>Korean aesthetic + realistic UGC</option><option>Korean fashion editorial</option><option>Realistic UGC affiliate</option><option>Minimalist luxury</option></select></div>
+<div class="field"><label for="mood">Warna / mood</label><select id="mood"><option>Pink, white, pastel</option><option>Beige, cream, brown</option><option>Clean white aesthetic</option><option>Soft neutral aesthetic</option><option>Dark elegant</option></select></div>
+</section>
+<section class="panel">
+<h2>02 · Pilih jenis konten</h2><div class="tabs" id="tabs">
+<button class="tab active" data-kind="all">✨ Full content pack</button><button class="tab" data-kind="photo">📸 Product photo</button>
+<button class="tab" data-kind="story">🎬 Storyboard 6 scenes</button><button class="tab" data-kind="hook">🔥 10 viral hooks</button>
+<button class="tab" data-kind="script">🎙️ Voice-over</button><button class="tab" data-kind="caption">✍️ Caption & CTA</button>
+</div><button class="primary" id="generate">✨ Generate content</button>
+<p class="note">Versi awal ini membuat konsep, prompt, storyboard, dan copywriting dari template lokal. Upload foto hanya untuk pratinjau di browser; foto tidak dikirim ke server.</p>
+<div class="note"><span class="pill">DEMO VERSION</span><br>Untuk membuat gambar AI sungguhan dan teks generatif dinamis, website perlu dihubungkan ke layanan AI melalui backend yang menjaga API key tetap rahasia.</div>
+</section>
+</div>
+<section class="panel result" id="result"><h2>03 · Hasil konten <span class="pill">PRETTYWEAR STUDIO</span></h2><pre id="output"></pre><div class="actions"><button class="primary" id="copy">Copy content</button><button class="secondary" id="download">Download .txt</button></div></section>
+<div class="footer">Prettywear AI · Your fashion content partner ♡</div>
+</main>
+<script>
+(()=>{
+let kind='all',uploadedName='';
+const $=id=>document.getElementById(id);
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{kind=b.dataset.kind;document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b))}));
+$('photo').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;if(!f.type.startsWith('image/'))return;uploadedName=f.name;$('previewImg').src=URL.createObjectURL(f);$('preview').style.display='block'});
+const hooks=['Awalnya cuma lihat-lihat, ternyata modelnya secantik ini!','Kalau suka outfit simple tapi tetap kelihatan classy, coba lihat ini.','POV: akhirnya menemukan baju yang gampang dipadukan.','Outfit simpel yang bikin penampilan terlihat lebih rapi.','Ini tipe baju yang bisa dipakai berkali-kali dengan styling berbeda.','Untuk kamu yang suka Korean outfit, jangan lewatkan model ini.','Kadang yang bikin outfit terlihat mahal justru potongannya.','Save dulu inspirasi outfit cantik ini!','Kalau bingung mau pakai outfit apa, model seperti ini bisa jadi pilihan.','Detail kecil, tapi bisa mengubah keseluruhan penampilan.'];
+const scenes=[['01 · HOOK','Close-up produk atau detail paling menarik.','Slow zoom in.'],['02 · PRODUCT REVEAL','Perlihatkan keseluruhan baju dari depan.','Smooth reveal.'],['03 · FABRIC DETAIL','Tampilkan tekstur bahan, jahitan, dan detail desain.','Macro close-up.'],['04 · STYLING','Padukan baju dengan celana atau rok yang cocok.','Gentle pan.'],['05 · OUTFIT VIEW','Tampilkan keseluruhan outfit dengan pose natural.','Slow camera movement.'],['06 · CTA','Tampilkan produk sekali lagi dan arahkan perhatian ke detailnya.','Final product shot.']];
+function make(){
+const name=$('name').value.trim()||'Fashion blouse wanita',detail=$('detail').value.trim()||'desain manis dan mudah dipadukan',audience=$('audience').value,platform=$('platform').value,style=$('style').value,mood=$('mood').value;
+const prompt=`Foto fashion produk ${name}. Detail: ${detail}. Gaya: ${style}. Palet warna: ${mood}. Pencahayaan natural, tekstur kain realistis, komposisi editorial profesional, detail produk akurat, format vertikal 9:16, tanpa tulisan dan watermark.`;
+let out=[];
+const add=(h,t)=>out.push(h+'\n'+t);
+if(kind==='all'||kind==='photo')add('📸 PRODUCT PHOTO PROMPTS','1. Flatlay: '+prompt+'\n2. Editorial: '+prompt+' Background majalah fashion minimalis.\n3. UGC: '+prompt+' Nuansa foto candid smartphone yang natural.\n4. Detail: '+prompt+' Close-up tekstur dan jahitan.\n5. Catalogue: '+prompt+' Latar putih bersih seperti katalog e-commerce.');
+if(kind==='all'||kind==='story')add('🎬 STORYBOARD · 6 SCENES',scenes.map(s=>s[0]+'\nVisual: '+s[1]+'\nGerakan kamera: '+s[2]+'\nPrompt: '+s[1]+' '+detail+'. Gaya '+style+', pencahayaan natural, video vertikal 9:16.').join('\n\n'));
+if(kind==='all'||kind==='hook')add('🔥 10 VIRAL HOOKS',hooks.map((h,i)=>(i+1)+'. '+h).join('\n'));
+if(kind==='all'||kind==='script')add('🎙️ VOICE-OVER · 15 DETIK','“Lagi cari outfit yang simple tapi tetap kelihatan stylish? Coba lihat '+name+'. '+detail+'. Model seperti ini cocok buat kamu yang suka gaya Korean fashion. Yuk, cek detail produknya!”\n\nArahan video: Hook → product reveal → detail → styling → CTA.');
+if(kind==='all'||kind==='caption')add('✍️ CAPTION & CTA','Lagi suka banget sama model outfit seperti ini! 💗\n'+name+' — '+detail+'. Cocok buat kamu yang suka tampilan simple, manis, dan effortless.\n\nCek produknya di sini: [LINK SHOPEE AFFILIATE]\n\nCTA:\n• Lihat detail produknya di sini ♡\n• Simpan dulu inspirasi outfit ini!\n• Klik link untuk cek warna dan ukuran.\n\n#KoreanFashion #OutfitWanita #FashionInspo #ShopeeAffiliate #Prettywear');
+add('📋 CONTENT BRIEF','Produk: '+name+'\nDetail: '+detail+'\nAudiens: '+audience+'\nPlatform: '+platform+'\nGaya: '+style+'\nMood: '+mood+(uploadedName?'\nFoto dipilih: '+uploadedName:'')+'\n\nPeriksa kembali warna, bahan, ukuran, dan klaim produk berdasarkan listing penjual sebelum diposting.');
+$('output').textContent=out.join('\n\n'+'—'.repeat(26)+'\n\n');$('result').style.display='block';$('result').scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('generate').addEventListener('click',make);
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('output').textContent);$('copy').textContent='✓ Tersalin';setTimeout(()=>$('copy').textContent='Copy content',1600)}catch(e){const t=document.createElement('textarea');t.value=$('output').textContent;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();$('copy').textContent='✓ Tersalin'}});
+$('download').addEventListener('click',()=>{const blob=new Blob([$('output').textContent],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='prettywear-content.txt';a.click();URL.revokeObjectURL(a.href)});
+})();
+</script></body></html>
